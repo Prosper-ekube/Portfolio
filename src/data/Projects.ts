@@ -1,0 +1,158 @@
+export type Project = {
+  slug: string;
+  name: string;
+  category: string;
+  description: string;
+  contribution: string;
+  stack: string[];
+  status: string;
+  featured: boolean;
+  coverImage: string;
+  gallery: string[];
+  liveUrl: string;
+  sourceUrl: string;
+  overview: string;
+  challenge: string;
+  solution: string;
+};
+
+export const projects: Project[] = [
+  {
+    slug: 'tradevia',
+    name: 'Tradevia',
+    category: 'Forex trading web application',
+    description: 'A forex trading web application designed around a focused, information-rich trading experience.',
+    contribution: 'Product engineering across the frontend and backend, including application structure and trading workflows.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Django', 'DRF', 'PostgreSQL'],
+    status: 'In development',
+    featured: true,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'Tradevia is being developed as a forex-focused trading platform, with a demo-first product scope and a dedicated trading interface.',
+    challenge: 'The product needs to present market information and trading workflows clearly while keeping important account and risk calculations authoritative on the backend.',
+    solution: 'The planned architecture separates the trading interface from backend business rules, with market data integration and account-aware trading workflows.',
+  },
+  {
+    slug: 'simulab',
+    name: 'SimuLab',
+    category: 'Educational robotics simulator',
+    description: 'A desktop learning environment for programming and simulating robot movement on a grid.',
+    contribution: 'Designed and developed the application, including its interface, command handling, simulation and learning features.',
+    stack: ['Python', 'Tkinter', 'Pygame', 'SQLite', 'PyInstaller'],
+    status: 'Academic project · Defense completed',
+    featured: true,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'SimuLab is an educational desktop application that helps learners explore basic robotics programming through a visual grid-based simulator.',
+    challenge: 'The application needed to make programming concepts approachable while safely interpreting user commands and showing their effect in a simulation.',
+    solution: 'The system combines a code editor, a grid-based robot environment, command guidance and learning progress features.',
+  },
+  {
+    slug: 'gerarnest',
+    name: 'GerarNest',
+    category: 'Smart-home commerce',
+    description: 'An e-commerce-style storefront for Orvibo smart-home products.',
+    contribution: 'Full-stack implementation, product API integration and deployment.',
+    stack: ['React', 'TypeScript', 'Django', 'DRF', 'PostgreSQL', 'Vercel', 'Render'],
+    status: 'Deployed',
+    featured: true,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'GerarNest presents smart-home products through a focused storefront experience.',
+    challenge: 'Product information needed to be manageable while keeping the shopping experience clear and responsive.',
+    solution: 'The application uses a Django REST API for product data and a React frontend for the storefront.',
+  },
+  {
+    slug: 'gerar-properties',
+    name: 'Gerar Properties',
+    category: 'Real estate website',
+    description: 'A real estate web project built to present property information through a dedicated online experience.',
+    contribution: 'Full-stack project development and deployment.',
+    stack: ['React', 'TypeScript', 'Django', 'Vercel'],
+    status: 'Client project',
+    featured: true,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'Gerar Properties is a real estate website project focused on presenting property-related information online.',
+    challenge: 'The experience needed to organize property content in a way that is easy to explore across devices.',
+    solution: 'A responsive web experience with a dedicated frontend and supporting application functionality.',
+  },
+  {
+    slug: 'krattonoaks',
+    name: 'KrattonOaks',
+    category: 'Corporate website',
+    description: 'A corporate website project with deployment and search-engine optimization work.',
+    contribution: 'Website development, deployment on Vercel with a custom domain, and SEO implementation.',
+    stack: ['React', 'TypeScript', 'Vercel', 'SEO'],
+    status: 'Deployed',
+    featured: true,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'KrattonOaks is a corporate web presence built to communicate the organization and its services.',
+    challenge: 'The website needed a clear structure, responsive presentation and a sound technical foundation for discoverability.',
+    solution: 'The project included responsive frontend implementation, deployment and SEO improvements.',
+  },
+  {
+    slug: 'useto',
+    name: 'UseEto',
+    category: 'Energy technology platform',
+    description: 'A platform for purchasing electricity and tracking usage.',
+    contribution: 'Frontend development during an internship, working with React, TypeScript, CSS and Framer Motion.',
+    stack: ['React', 'TypeScript', 'CSS', 'Framer Motion'],
+    status: 'Internship project',
+    featured: false,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'UseEto is a platform focused on electricity purchasing and usage tracking.',
+    challenge: 'The interface needed to make energy-related actions and usage information straightforward to understand.',
+    solution: 'Contributed frontend implementation and interface interactions as part of the project team.',
+  },
+  {
+    slug: 'faculty-vte-website',
+    name: 'Faculty of VTE Website',
+    category: 'Institutional website',
+    description: 'A faculty website developed collaboratively as part of a five-person team.',
+    contribution: 'Frontend development using React and Tailwind CSS.',
+    stack: ['React', 'Tailwind CSS'],
+    status: 'Collaborative project',
+    featured: false,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'A web presence for the Faculty of Vocational and Technical Education.',
+    challenge: 'The project required a coherent interface for presenting faculty information and resources.',
+    solution: 'Contributed to the frontend implementation as part of a collaborative team.',
+  },
+  {
+    slug: 'tradevia-marketing-website',
+    name: 'Tradevia Marketing Website',
+    category: 'Marketing website',
+    description: 'The marketing website created separately from the Tradevia trading application.',
+    contribution: 'Frontend website development.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS'],
+    status: 'Separate marketing project',
+    featured: false,
+    coverImage: '',
+    gallery: [],
+    liveUrl: '',
+    sourceUrl: '',
+    overview: 'A marketing-focused website for the Tradevia product, separate from the trading web application.',
+    challenge: 'The marketing experience needed to communicate the product independently of the application interface.',
+    solution: 'A dedicated website with its own presentation and content structure.',
+  },
+];
+
+export const featuredProjects = projects.filter((project) => project.featured);
